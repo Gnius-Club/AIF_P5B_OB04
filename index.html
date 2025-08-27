@@ -1,24 +1,293 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 1: Volcán</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
-</body>
 
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 1: Volcán</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Comprender la reputación digital y marca personal temprana.</li>
+                                        <li>Analizar cómo nuestras acciones en línea afectan cómo nos ven los demás.</li>
+                                        <li>Definir reputación digital.</li>
+                                        <li>Reconocer ejemplos de impactos positivos y negativos (influencers, figuras públicas, estudiantes).</li>
+                                        <li>Analizar cómo una publicación puede impactar la reputación y reflexionar sobre qué tipo de imagen desean proyectar en Internet.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Creación en equipo de un ‘Mapa de Reputación’ y una ‘Ruta Alternativa’.</li>
+                                        <li>Creación individual de una "Regla de Oro de la Reputación" (Tweet de Aprendizaje).</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar ideas previas sobre las acciones de un buen ciudadano digital de forma rápida y visual.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Proyecta Diapositiva 2. Recuerdo Relámpago: EmojiClave.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Equipo, muy buen día! Hoy vamos a hacer una pausa especial en nuestras misiones de tecnología para hablar de algo igual de importante: la Ciudadanía Digital. Como saben, en Gnius Club, la mayoría de estas lecciones son aventuras que ustedes vivirán en casa, a su propio ritmo. Son su entrenamiento personal para convertirse en líderes digitales. Pero hoy, para lanzar esta increíble parte del programa, vamos a completar la primera misión todos juntos, aquí en clase. Será una muestra de cómo funcionan y por qué son tan cruciales. Para empezar, vamos a activar la mente con un reto rápido. En la pantalla ven varios emojis. Piensen en silencio: ¿Cuál de estos emojis representa mejor la acción de ser un buen ciudadano digital? No hay una sola respuesta correcta, lo importante es la razón detrás de su elección.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Realiza una breve reflexión guiada para conectar la dinámica con el tema de la misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Veo que eligieron emojis que representan pensar, ayudar, proteger... Esas son acciones de un buen ciudadano digital. Hoy vamos a descubrir que esas mismas acciones, cuando las hacemos en línea, construyen algo muy poderoso llamado reputación digital. Es como la fama o la imagen que tenemos en internet. ¿Cómo se construye? ¿Podemos decidir cómo queremos que sea? Vamos a investigarlo.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Explorar de forma individual los conceptos de reputación, impacto de publicaciones y ejemplos positivos/negativos.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 0 minutos</h3>
+                            <p>Proyecta Diapositiva 3. Conexión Ada: Misión Volcán.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Ahora es momento de trabajar con Ada. Ada es su guía de IA personal para todas las misiones de Ciudadanía Digital, la hermana de Xolo. Ella les presentará los casos, les hará preguntas y los ayudará a reflexionar. Hoy haremos la primera misión aquí, pero recuerden: a partir de la próxima, estas misiones aparecerán en su Gnius Space para que las completen en casa. Son una parte fundamental de su calificación y de su crecimiento. Conéctense a la plataforma e inicien sesión. La clave de activación para nuestra misión de hoy es: Misión Volcán. Escríbanla cuando se las pida. ¡Vamos a explorar juntos!”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 20 minutos</h3>
+                            <p>Proyecta Diapositiva 4. Timer 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un dilema práctico sobre el impacto de una publicación para contextualizar el reto creativo y analítico.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Proyecta Diapositiva 5. Challenge Express: Mapa de Reputación.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Atención, tenemos un caso que analizar. Escuchen la historia: Mateo es un chico al que le encantan los videojuegos y es muy bueno creando memes. Un día, después de una partida difícil, crea un meme muy gracioso burlándose de un jugador del equipo contrario que cometió un error clave y lo publica en el chat del grupo. <br>El meme se hace viral. Algunos lo celebran y lo comparten, pero otros, incluyendo amigos del jugador afectado, lo ven como una burla cruel. La reputación de Mateo, que era ‘el chico divertido’, empieza a dividirse. Para algunos es un genio, para otros es un abusón.<br>Este es su reto: En equipos de 3 a 4 integrantes, van a crear un ‘Mapa de Reputación’ para Mateo.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Pide a los equipos que tomen una hoja, la dividan en dos y llenen los impactos positivos y negativos del meme de Mateo.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Tomen una hoja. Divídanla en dos. De un lado, escriban los impactos positivos que tuvo el meme de Mateo (¿Ganó popularidad? ¿Hizo reír a algunos?). Del otro lado, los impactos negativos (¿Lastimó a alguien? ¿Qué imagen proyectó?). Piensen en todas las consecuencias, las visibles y las invisibles. Tienen 3 minutos para llenar su mapa.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Pide a los equipos que dibujen una ‘Ruta Alternativa’ en la parte de abajo de su mapa.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Ahora, en la parte de abajo de su mapa, van a dibujar una ‘Ruta Alternativa’. ¿Qué podría haber hecho Mateo para ser gracioso sin lastimar a nadie? ¿Podría haber hecho un meme sobre su propio error o sobre algo gracioso del juego en general? Diseñen una acción que construya una reputación positiva para todos. Tienen 3 minutos.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 4: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Pide a los equipos que compartan sus hallazgos y rutas alternativas.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Cada equipo compartirá su hallazgo más importante. ¿Qué pesó más, lo positivo o lo negativo? Y lo más importante, ¿cuál fue su Ruta Alternativa? Escuchen las ideas de los demás. Hay muchas formas de ser creativo y respetuoso a la vez.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Sintetizar el aprendizaje en una regla personal sobre la responsabilidad al publicar.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Proyecta Diapositiva 9. Tweet de Aprendizaje.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para cerrar, escriban su propia Regla de Oro de la Reputación. Una frase, un tweet, que resuma su compromiso sobre cómo construir una imagen positiva.<br>Ejemplo del maestro: Mi regla: La mejor broma es la que nos hace reír a todos, no la que se ríe de uno. #ReputaciónPositiva<br>Antes de terminar, quédense con una idea que tenga sentido para ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Pide a los estudiantes que compartan el tweet con un compañero y escuchen su idea.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Compartan su Regla de Oro con la persona de al lado. Escuchen su regla. ¿En qué se parecen? ¿Qué pueden aprender de su perspectiva? Fortalecer nuestra ética es un trabajo en equipo.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Proyecta Diapositiva 10. Reflexión final.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Excelente trabajo colaborativo. Hoy han experimentado de primera mano cómo funciona una misión de Ciudadanía Digital. A partir de ahora, cada dos semanas encontrarán una nueva aventura con Ada en su Gnius Space para realizar en casa. Son rápidas, interactivas y súper importantes. Y ahora, hablemos de cómo su esfuerzo, tanto en clase como en casa, se recompensa. Es momento de presentarles el sistema Mon-e.
+
+Mon-e es la moneda virtual de Gnius Club, diseñada para premiar su dedicación. Así es como funciona:
+
+Primero, ¿Cómo ganan Mon-e?
+
+Por cada misión de tecnología que completen en clase, ganarán 5 Mon-e.
+Pero aquí es donde su trabajo en casa se vuelve clave: por cada misión de Ciudadanía Digital que completen en casa con Ada, ganarán 10 Mon-e. ¡El doble! Porque valoramos enormemente su compromiso con ser creadores responsables.
+
+Segundo, ¿Para qué sirve el Mon-e? Todo el Mon-e que acumulen lo podrán canjear por horas de impresión 3D para dar vida a sus ideas. Es una recompensa increíble que conecta su aprendizaje digital con la creación en el mundo físico.
+
+Y tercero, LA REGLA DE ORO: Al igual que en la vida real, el poder viene con la responsabilidad. NO podrán usar su Mon-e para impresiones 3D hasta que hayan completado las 16 lecciones de Ciudadanía Digital en casa. Su pasaporte para el mundo de la creación física es demostrar que son ciudadanos digitales éticos y conscientes.
+
+Al completar esta primera misión juntos, ya han ganado sus primeros 10 Mon-e. ¡Felicidades! Estén atentos a su Gnius Space para la próxima aventura digital. El poder de sus creaciones es inmenso, y hoy han aprendido a manejarlo con sabiduría.”
+
+</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
